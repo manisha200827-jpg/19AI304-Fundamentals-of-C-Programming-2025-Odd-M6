@@ -216,41 +216,6 @@ struct employee
     char ename[50];
     float salary;
 };
-int main()
-{
-    struct employee emp[50];
-    int n, i;
-    float high;
-    printf("Enter number of employees: ");
-    scanf("%d", &n);
-    for (i = 0; i < n; i++)
-    {
-        printf("\nEnter details of employee %d\n", i + 1);
-        printf("Employee Number: ");
-        scanf("%d", &emp[i].eno);
-        printf("Employee Name: ");
-        scanf(" %[^\n]", emp[i].ename);  
-        printf("Employee Salary: ");
-        scanf("%f", &emp[i].salary);
-    }
-    high = emp[0].salary;
-    for (i = 1; i < n; i++)
-    {
-        if (emp[i].salary > high)
-        high = emp[i].salary;
-    }
-    printf("\nEmployee(s) with Highest Salary:\n");
-    for (i = 0; i < n; i++)
-    {
-        if (emp[i].salary == high)
-        {
-            printf("\nEmployee Number: %d", emp[i].eno);
-            printf("\nEmployee Name  : %s", emp[i].ename);
-            printf("\nEmployee Salary: %.2f\n", emp[i].salary);
-        }
-    }
-    return 0;
-}
 # Output:
 <img width="822" height="593" alt="image" src="https://github.com/user-attachments/assets/8d704ad0-e743-43a6-a6e6-f5bfb957269a" />
 
