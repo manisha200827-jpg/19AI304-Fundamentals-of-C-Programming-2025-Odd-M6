@@ -209,13 +209,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
-#include <stdio.h>
-struct employee
-{
-    int eno;
-    char ename[50];
-    float salary;
-};
+<img width="770" height="857" alt="image" src="https://github.com/user-attachments/assets/ad9dfb1f-a899-4f1d-85d4-ccddd9517538" />
+
 # Output:
 <img width="822" height="593" alt="image" src="https://github.com/user-attachments/assets/8d704ad0-e743-43a6-a6e6-f5bfb957269a" />
 
